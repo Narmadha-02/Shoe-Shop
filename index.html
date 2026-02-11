@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="newweb.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Beau+Rivage&family=Fascinate+Inline&family=Monsieur+La+Doulaise&family=Mrs+Sheppards&family=Neonderthaw&family=Rye&family=UnifrakturCook:wght@700&family=WindSong:wght@400;500&family=Yellowtail&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide|Sofia|Trirong">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <style>
+    body { background:#000; margin:0; font-family:Arial, sans-serif; color:#fff; }
+    .footer { width:100%; padding:40px 5%; background:#000; color:#fff; }
+    .footer-section { margin-bottom:40px; }
+    .footer h2 { font-size:18px; margin-bottom:15px; font-weight:bold; }
+    .brand-grid, .store-grid { width:100%; border:1px solid #555; border-collapse:collapse; }
+    .brand-grid td, .store-grid td { border:1px solid #555; padding:10px; text-align:left; }
+    a { color:#8ab4ff; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body style="background-color: white">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+ 
+  <div class="we">
+    <div style="background-color: black;color:white;height:30px;" class="alert alert-dark" role="alert">
+ <h3 style="margin-top:-7px;font-size:11px;margin-left:440px"> Sign In & Get Flat Rs 250 /- Off on your First Purchase!, Use Code - WELCOME250</h3>
+</div>
+  <div class="n">
+  <nav class="navbar navbar-expand">
+    
+  <div class="container-fluid" style="margin-top:-40px;margin-bottom:-10px" >
+    <img  style="height:150px;width:150px;margin-left:-30px" src="images\shoes-logo-design-template-premium-vector-removebg-preview.png">
+    <h3 style="margin-left:-820px;color:black;margin-top:60px;font-size:18px;font-family:'Audiowide', sans-serif" >FlexStep</h3>
+   <div id="a" style="margin-right:-300px;margin-top:10px;display:flex">
+  <div class="d" style="margin-top:-30px">
+  <a href="women.html" class="dropbtn"style="font-size:18px; margin-top:10px;color:black;font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif"><span class="un">Women</span></a>
+ 
+</div>
+  <div class="d">
+  <a href="men.html" class="dropbtn" style="font-size:18px;margin-top:-20px;margin-left:-10px;color:black;font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif"><span class="un">Men</span></a>
+
+</div>
+  <div class="d">
+  <a href="kids.html"class="dropbtn" style="font-size:18px;margin-top:-20px;margin-left:-10px;color:black;font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif"><span class="un">Kids</span></a>
+   
+</div>
+  <div class="d">
+  <a href="Accesories.html"class="dropbtn" style="font-size:18px;margin-top:-20px;margin-left:-10px;color:black;font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif"><span class="un">Accessories</span></a>
+   
+</div>
+  <div class="dropdown" style="margin-top: -3px;">
+  <a href="gallery.html"class="dropbtn" style="font-size:18px;margin-left:-10px;color:black;font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif"><span class="un">Brand<i class="fa fa-caret-down"></i></span></a>
+     <div class="dropdown-content">
+    <a href="#"><span class="on">JOVE</span></a>
+    <a href="#"><span class="on">COBBLERZ</span></a>
+    <a href="#"><span class="on">RONNIE GREY</span></a>
+    <a href="#"><span class="on">LA BOTTE </span></a>
+    <a href="#"><span class="on">KetImporta</span></a>
+    <a href="#"><span class="on">IVITA</span></a>
+    <a href="#"><span class="on">COOD</span></a>
+    <a href="#"><span class="on">GABICCI</span></a>
+  </div>
+  </div>
+<div class="search-container" style="margin-right: 300px;margin-top:-21px">
+
+ <span class="material-icons search-icon" id="searchBtn"><img style="margin-left:20px; width:24px" src="images\search.png"></span>
+
+    <div class="search-box" id="searchBox">
+        <input type="text" placeholder="Search products...">
+        <span class="material-icons close-btn" id="closeBtn"><img style="width: 25px;" src="images\close.png"> </span>
+    </div>
+<a href="login.html"><img style="margin-left:20px; width:24px" src="images\avatar.png"></a>
+<a onclick="openCart()" ><img onclick="openCart()"style="margin-left:20px; width:24px" src="images\shopping-cart.png"></a>
+<div id="overlay" class="overlay" onclick="closeCart()"></div>
+<div id="cart" class="cart-container">
+<div class="cart-header"style="color: black;">Cart <span style="color: black;" class="close-cart" onclick="closeCart()">✖</span></div>
+<div class="cart-items" id="cart-items"style="color: black;"></div>
+<div class="cart-footer">
+<div class="total" id="total"style="color: black;">Total: ₹0</div>
+<button class="checkout-btn">Checkout</button>
+</div>
+</div>
+<script>
+let cart=[{name:"Women Beige Solid Pumps Sandals",price:3050,qty:1},{name:"Men Black & Blue Animal Print Loafers",price:4250,qty:2},{name:"Women Black Embellished Pumps",price:2450,qty:2}];
+function openCart(){document.getElementById("cart").classList.add("active");document.getElementById("overlay").classList.add("active");renderCart();}
+function closeCart(){document.getElementById("cart").classList.remove("active");document.getElementById("overlay").classList.remove("active");}
+function increaseQty(name){let item=cart.find(p=>p.name===name);item.qty++;renderCart();}
+function decreaseQty(name){let item=cart.find(p=>p.name===name);if(item.qty>1)item.qty--;else removeItem(name);renderCart();}
+function removeItem(name){cart=cart.filter(p=>p.name!==name);renderCart();}
+function renderCart(){let c=document.getElementById("cart-items");c.innerHTML="";let total=0;cart.forEach(item=>{total+=item.price*item.qty;c.innerHTML+=`<div class='cart-item'><div><div class='cart-item-title'>${item.name}</div><div>₹${item.price}</div></div><div class='qty-control'><button onclick="decreaseQty('${item.name}')">-</button><span>${item.qty}</span><button onclick="increaseQty('${item.name}')">+</button></div><span class='remove-item' onclick="removeItem('${item.name}')">✖</span></div>`;});document.getElementById("total").innerText="Total: ₹"+total;}
+</script>
+</div>
+</div>
+</nav> 
+
+    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel" style="margin-top:-30px">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images\Screenshot 2025-10-14 163822.png" class="d-block w-100" alt="sales2">
+    </div>
+    <div class="carousel-item">
+      <img src="images\Screenshot 2025-10-14 163752.png" class="d-block w-100" alt="sales1">
+    </div>
+    <div class="carousel-item">
+      <img src="images\Screenshot 2025-10-14 163910.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="images/Screenshot 2025-10-14 163933.png" class="d-block w-100" alt="...">
+    </div><div class="carousel-item">
+      <img src="images/Screenshot 2025-10-14 164001.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<div class="u">
+<h1 style="margin-top:50px;margin-bottom:-20px;margin-left:40px;color: black">NEW ARRIVALS</h1>
+<a href="women.html"><button style="margin-top:60px;margin-left:800px" type="button" class="btn btn-dark">View All -></button></a>
+</div>
+  <div class="row flex-nowrap overflow-auto" id="productRow">
+    <!-- Card 1 -->
+    <div class="col-md-3 col-10 " style="margin-top: 70px;width:300px;margin-left:40px">
+      <div class="card product-card">
+        <div class="product-img">
+          <span class="discount-badge">25% Off</span>
+          <img src="https://www.shoetree.io/cdn/shop/files/SS25-JV080725_PINK_1_5270366a-1a60-401e-adf6-26447830ab29.jpg?v=1754326608&width=533"  onmouseover="src='https://www.shoetree.io/cdn/shop/files/SS25-JV080725_PINK_2_3d35b696-6516-4f7b-b20a-d57c8fb68fd6.jpg?v=1754326608&width=533';" onmouseout="src='https://www.shoetree.io/cdn/shop/files/SS25-JV080725_PINK_1_5270366a-1a60-401e-adf6-26447830ab29.jpg?v=1754326608&width=533'; "alt="">
+        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Women Beige Solid Pumps Sandals</div>
+          <div class="price">Rs. 2,999 <span class="old-price">Rs. 3,999</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 70px;width:300px">
+      <div class="card product-card">
+        <div class="product-img">
+          <span class="discount-badge">40% Off</span>
+          <img src="https://www.shoetree.io/cdn/shop/files/SS25-JV070725_COFFEE_1_8826bc03-d4a5-4172-90c1-50dd5a108133.jpg?v=1754326583&width=533" onmouseover="src='https://www.shoetree.io/cdn/shop/files/SS25-JV070725_COFFEE_2_314fb680-9be0-4606-b8dd-343f7e6b8288.jpg?v=1754326583&width=533'" onmouseout="src='https://www.shoetree.io/cdn/shop/files/SS25-JV070725_COFFEE_1_8826bc03-d4a5-4172-90c1-50dd5a108133.jpg?v=1754326583&width=533'" alt="">
+        </div>
+        <div class="product-details">
+          <div class="brand-name">Ronnie Grey</div>
+          <div class="product-title">Women Black Solid Backstrap Sandals</div>
+          <div class="price">Rs. 2,099 <span class="old-price">Rs. 3,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 70px;width:300px">
+      <div class="card product-card">
+        <div class="product-img">
+          <span class="discount-badge sold-out">Sold out</span>
+          <img src="https://www.shoetree.io/cdn/shop/files/SS25-JV070725_L_1_35da231e-d1ad-44e5-af60-f59a2a03181f.jpg?v=1754326570&width=533" onmouseover="src='https://www.shoetree.io/cdn/shop/files/SS25-JV070725_L_2_688fb3b3-0561-491c-8d96-a000ce8ba4b6.jpg?v=1754326570&width=533'" onmouseout="src='https://www.shoetree.io/cdn/shop/files/SS25-JV070725_L_1_35da231e-d1ad-44e5-af60-f59a2a03181f.jpg?v=1754326570&width=533'" alt="">
+         
+        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Women Black Embellished Pumps</div>
+          <div class="price">Rs. 2,699 <span class="old-price">Rs. 4,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 70px;width:300px">
+      <div class="card product-card">
+        <div class="product-img">
+          <span class="discount-badge">25% Off</span>
+          <img src="https://www.shoetree.io/cdn/shop/files/SS25-7964-H1590_GOLD_1_4f8f4f23-ca08-4779-8b3b-ab78bb78aefe.jpg?v=1754326557&width=533" onmouseover="src='https://www.shoetree.io/cdn/shop/files/SS25-7964-H1590_GOLD_2_7533dc8c-821c-4b9e-8e15-1a0017efe808.jpg?v=1754326557&width=533'" onmouseout="src='https://www.shoetree.io/cdn/shop/files/SS25-7964-H1590_GOLD_1_4f8f4f23-ca08-4779-8b3b-ab78bb78aefe.jpg?v=1754326557&width=533'" alt="">
+
+        </div>
+        <div class="product-details">
+          <div class="brand-name">Cobblerz</div>
+          <div class="product-title">Men Black & Blue Animal Print Loafers</div>
+          <div class="price">Rs. 10,499 <span class="old-price">Rs. 13,999</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+    </div>
+    <div class="u">
+      <h1 style="margin-top:50px;margin-bottom:-20px;margin-left:40px;color: black">BEST SELLERS</h1>
+<a href="women.html"><button style="margin-top:60px;margin-left:800px" type="button" class="btn btn-dark">View All -></button></a>
+</div>
+    <div class="row flex-nowrap overflow-auto" id="productRow">
+    <!-- Card 1 -->
+    <div class="col-md-3 col-10 " style="margin-top: 70px;width:300px;margin-left:40px">
+      <div class="card product-card">
+        <div class="product-img">
+          <span class="discount-badge">25% Off</span>
+          <img src="https://www.shoetree.io/cdn/shop/files/NY16_BEIGE_1_01520fb8-af15-4c4e-bf3f-134fd9bfebe4.jpg?v=1751606226&width=533" onmouseover="src='https://www.shoetree.io/cdn/shop/files/NY16_BEIGE_2_ee316c5f-9a17-4e12-bcba-20bd428b8793.jpg?v=1751606226&width=533'" onmouseout="src='https://www.shoetree.io/cdn/shop/files/NY16_BEIGE_1_01520fb8-af15-4c4e-bf3f-134fd9bfebe4.jpg?v=1751606226&width=533'" alt="">
+ 
+        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Women Beige Solid Pumps Sandals</div>
+          <div class="price">Rs. 2,999 <span class="old-price">Rs. 3,999</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+ <!-- Card 3 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 70px;width:300px">
+      <div class="card product-card">
+        <div class="product-img">
+          <span class="discount-badge sold-out">Sold out</span>
+          <img src="https://www.shoetree.io/cdn/shop/files/SS25-J059-S063_WHITE_1_f46e8379-702f-471a-bb4b-ff7a1ef4ef8d.jpg?v=1754326483&width=533" onmouseover="src='https://www.shoetree.io/cdn/shop/files/SS25-J059-S063_WHITE_2_faa8d414-48cf-40f1-9876-20f3389d4c8f.jpg?v=1754326482&width=533'" onmouseout="src='https://www.shoetree.io/cdn/shop/files/SS25-J059-S063_WHITE_1_f46e8379-702f-471a-bb4b-ff7a1ef4ef8d.jpg?v=1754326483&width=533'" alt="">
+        
+        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Women Black Embellished Pumps</div>
+          <div class="price">Rs. 2,699 <span class="old-price">Rs. 4,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 70px;width:300px">
+      <div class="card product-card">
+        <div class="product-img">
+          <span class="discount-badge">40% Off</span>
+          <img src="https://www.shoetree.io/cdn/shop/files/AE04_PINK_1_b7561220-4bdd-495f-ba75-ef34e696b740.jpg?v=1751606093&width=533" onmouseover="src='https://www.shoetree.io/cdn/shop/files/AE04_PINK_2_7ea34c38-7c2f-4bb7-8a4c-9d9835b59d56.jpg?v=1751606093&width=533'" onmouseout="src='https://www.shoetree.io/cdn/shop/files/AE04_PINK_1_b7561220-4bdd-495f-ba75-ef34e696b740.jpg?v=1751606093&width=533'" alt="">
+   
+        </div>
+        <div class="product-details">
+          <div class="brand-name">Ronnie Grey</div>
+          <div class="product-title">Women Black Solid Backstrap Sandals</div>
+          <div class="price">Rs. 2,099 <span class="old-price">Rs. 3,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+
+   
+
+    <!-- Card 4 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 70px;width:300px">
+      <div class="card product-card">
+        <div class="product-img">
+          <span class="discount-badge">25% Off</span>
+          <img src="https://www.shoetree.io/cdn/shop/files/605-Y173_BEIGE_1_4916b873-8182-4532-b018-0a0bd8bec711.jpg?v=1751606053&width=533" onmouseover="src='https://www.shoetree.io/cdn/shop/files/605-Y173_BEIGE_2_5ec240ee-ecdc-466e-bbe0-0c9d761fb999.jpg?v=1751606053&width=533'" onmouseout="src='https://www.shoetree.io/cdn/shop/files/605-Y173_BEIGE_1_4916b873-8182-4532-b018-0a0bd8bec711.jpg?v=1751606053&width=533'" alt="">
+   
+        </div>
+        <div class="product-details">
+          <div class="brand-name">Cobblerz</div>
+          <div class="product-title">Men Black & Blue Animal Print Loafers</div>
+          <div class="price">Rs. 10,499 <span class="old-price">Rs. 13,999</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+    </div>
+
+      <div class="price-container" style="margin-top: 100px; gap:25px; ">
+    <div class="price-card" style="margin-left:-1px;width:350px">
+      <h3>Budget friendly</h3>
+      <h1>UNDER<br>RS 799</h1>
+    </div>
+
+    <div class="price-card"style="width:350px">
+      <h1>TRENDING<br>STYLES</h1>
+      <p>RS 799–1499</p>
+    </div>
+
+    <div class="price-card"style="width:350px">
+      <h3>New Arrivals</h3>
+      <h1>ABOVE<br>RS 1499*</h1>
+    </div>
+  </div>
+</div>
+ 
+<div class="price-container" style="margin-top: 100px; gap:30px; ">
+    <div class="price-car">
+   <a href="men.html"> <img style="border-radius:15px" src="https://www.shoetree.io/cdn/shop/files/men_600x400_1_2dd966fd-8ea9-4bcb-ba7f-404c012f8096.png?v=1736323784&width=1000"></a> 
+    </div>
+
+    <div class="price-car"style="border-radius:50px">
+   <a href="women.html"><img  style="border-radius:15px"  src="https://www.shoetree.io/cdn/shop/files/women_600x400_1_5b850145-0e0f-4d37-ab6e-1ca6f085bb15.png?v=1736323785&width=1000"></a> 
+    </div>
+</div>
+     <h1 style="margin-left: 45px;margin-top:60px;color: black">SHOP BY CATEGORY</h1>
+
+<div class="row flex-nowrap overflow-auto" id="productRow">
+    <!-- Card 1 -->
+    <div class="col-md-3 col-10 " style="margin-top: 70px;margin-bottom:100px; width:300px;margin-left:40px">
+      <div class="card product-card" style="height: 300px;">
+        <div class="product-img">
+          <img src="https://www.shoetree.io/cdn/shop/files/Formals_600x_crop_center_ed7e1ba5-d6cb-4762-b569-313b2a740979.jpg?v=1736323782" alt="">
+        </div>
+       
+          <button class="choose-btn">FORMALS</button>
+        </div>
+      </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 70px;width:300px">
+      <div class="card product-card" style="height: 300px;">
+        <div class="product-img">
+          <img src="https://www.shoetree.io/cdn/shop/files/Casuals_600x_crop_center_220df01c-c1e7-4dda-aa50-4b214be79795.jpg?v=1736323780" alt="">
+        </div>
+       
+          <button class="choose-btn">CASUALS</button>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 70px;width:300px">
+      <div class="card product-card" style="height: 300px;">
+        <div class="product-img">
+          <img src="https://www.shoetree.io/cdn/shop/files/Party_600x_crop_center_8b1d82a5-6e6e-4104-aa83-d9f96fdb801b.jpg?v=1736323783" alt="">
+        </div>
+        
+          <button class="choose-btn">PARTY</button>
+        </div>
+    </div>
+
+    <!-- Card 4 -->
+   <div class="col-md-3 col-10 me-3"  style="margin-top: 70px;width:300px">
+      <div class="card product-card" style="height: 300px;">
+        <div class="product-img">
+          <img src="https://www.shoetree.io/cdn/shop/files/Heels_600x_crop_center_b48383f5-3211-4210-adbc-313f6c4b6b1d.jpg?v=1736323779" alt="">
+        </div>
+        
+          <button class="choose-btn">HEELS</button>
+        </div>
+    </div>
+    </div>
+     <h1 style="margin-left: 45px;margin-bottom:60px;margin-top:-20px;color: black">INFLUENCERS PICK</h1>
+     <div class="qwe">
+     <video autoplay loop muted style="margin-left: 50px;border-radius:15px" >
+  <source src="https://www.shoetree.io/cdn/shop/videos/c/vp/e74e061b716b4f3482f5dbce67923f79/e74e061b716b4f3482f5dbce67923f79.HD-1080p-2.5Mbps-41871802.mp4?v=0" type="video/mp4">
+</video>
+<video autoplay loop muted  style="border-radius:15px">
+  <source src="https://www.shoetree.io/cdn/shop/videos/c/vp/d72f56cb38284ccf90d834f0312d2b36/d72f56cb38284ccf90d834f0312d2b36.HD-1080p-2.5Mbps-41871801.mp4?v=0" type="video/mp4">
+</video>
+<video autoplay loop muted  style="border-radius:15px">
+  <source src="https://www.shoetree.io/cdn/shop/videos/c/vp/eb9b31a35dd945bba2737c698ecb1627/eb9b31a35dd945bba2737c698ecb1627.HD-1080p-2.5Mbps-41872591.mp4?v=0" type="video/mp4">
+</video>
+<video autoplay loop muted  style="border-radius:15px">
+  <source src="https://www.shoetree.io/cdn/shop/videos/c/vp/a82ba9256ac74e5399561bdd84498cbe/a82ba9256ac74e5399561bdd84498cbe.HD-1080p-2.5Mbps-41871803.mp4?v=0" type="video/mp4">
+</video>
+</div>
+<footer class="footer">
+  <div class="footer-top">
+
+    <div class="footer-column">
+      <h3>INFORMATION</h3>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Terms & condition</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#">Sell With Us</a></li>
+        <li><a href="#">Offer T&C</a></li>
+        <li><a href="#">Store Locator</a></li>
+        <li><a href="#">Blogs</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>CUSTOMER SERVICE</h3>
+      <ul>
+        <li><a href="#">Return & Exchange</a></li>
+        <li><a href="#">Shipping Policy</a></li>
+        <li><a href="#">FAQ's</a></li>
+        <li><a href="#">Create Return & Exchange</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>SIGN UP AND SAVE</h3>
+      <div class="email-area">
+        <input type="email" placeholder="Email">
+        <button id="sendBtn">➜</button>
+      </div>
+
+      <div class="social-icons">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h3>REACH AT US</h3>
+      <p><b>Shubh Footwear Products Pvt. Ltd.</b></p>
+      <p>Shop No A-41 & 42, Second Floor, Palam Extension, Near Dwarka Sector-7,  
+        New Delhi -110075</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025, ShoeTree · <a href="#">Refund policy</a> · 
+      <a href="#">Privacy policy</a> · 
+      <a href="#">Terms of service</a> · 
+      <a href="#">Shipping policy</a>
+    </p>
+  </div>
+
+  <div class="footer-description">
+    <h2>Shoe Tree - Your Tree Of Fashion</h2>
+    <p>
+      Looking for trendy and stylish <a href="#">shoes for men</a> and 
+      <a href="#">women online</a>? Want to look the part in style?
+      You have arrived at the right place and the right tree - SHOE TREE.
+    </p>
+
+    <h2>Best Online Shopping Fashion Footwear and Lifestyle</h2>
+    <p>
+      Looking for the best <a href="#">mojari, peep toes</a>, 
+      <a href="#">oxford shoes</a> or <a href="#">ladies wallet</a> 
+      to make a statement? SHOE TREE has you covered.
+    </p>
+
+    <p>Life can’t be more bliss!!!</p>
+  </div>
+
+</footer>
+<div class="footer">
+
+  <div class="footer-section">
+    <h2>Our Brands</h2>
+    <p>We have a host of brands that are eager to sell their products on our platform. <u>The list include-</u></p>
+    <table class="brand-grid">
+      <tr><td>JOVE</td><td>COBBLERZ</td></tr>
+      <tr><td>RONNIE GREY</td><td>La Botte</td></tr>
+      <tr><td>SCENTRA</td><td></td></tr>
+      <tr><td>TONI ROSSI</td><td></td></tr>
+      <tr><td>ID</td><td>GABICCI</td></tr>
+      <tr><td>Ketimporta</td><td>COOD</td></tr>
+      <tr><td>UVITA</td><td></td></tr>
+    </table>
+  </div>
+
+  <div class="footer-section">
+    <h2>Payment options</h2>
+    <p>All Major payment methods (Visa, RuPay, MasterCard, American Express) are accepted. Payment ways include Cards, UPI, Netbanking and PayPal. Cash on Delivery option is also available subject to covid guidelines. You can also pay using Phonepe wallet, PayZapp, JioMoney, Mobikwik etc. You also get the option to pay later by using Lazypay wherein you get upto Rs. 500 cashback on Lazypay.</p>
+  </div>
+
+  <div class="footer-section">
+    <h2>Contest Alerts</h2>
+    <p>Love participating in contests? Shoe Tree keeps holding contests for its customers which include cool offers every single time. Head to the social media channels of Shoe Tree (Instagram, Facebook) to know more and participate before cool products slip away from your hands. Moreover the welcome offer (code - Welcome250) for new customers is always open and you can easily find discounts going on 24/7 all round the year.</p>
+  </div>
+
+  <div class="footer-section">
+    <h2>Create Return and Exchange</h2>
+    <p>Shoe Tree offers you an option to create a return and exchange for your product if you want to. Just input your order number and phone/zip code/email and follow the procedures as explained. For more information click <a href="#">here</a>.</p>
+  </div>
+
+  <div class="footer-section">
+    <h2>The Shoe Tree Story - Sowing The Seeds Of Fashion</h2>
+    <p>Est. in 2005, Shoe Tree is spread all over India via 15+ cities and visible in 25+ stores. With the convenience of a true omni-channel, it aims to provide a seamless hassle-free shopping experience to their customers. That is the benchmark that Shoe Tree has set its standards on. Among its many e-commerce giants Shoe Tree being one of the oldest aims to now expand its customer base through the launch of its online portal and become one of the best online shopping sites in India.</p>
+  </div>
+
+  <div class="footer-section">
+    <h2>Shoe Tree Store Locator</h2>
+    <p>Shoe Tree has many stores all over India which are mentioned below:-</p>
+
+    <h3>Delhi</h3>
+    <table class="store-grid">
+      <tr><td>Shoe Tree, Dwarka</td><td>Shoe Tree, Kamla Nagar</td></tr>
+    </table>
+
+    <h3>Punjab</h3>
+    <table class="store-grid">
+      <tr><td>Shoe Tree, ALPHA1 MALL AMTSR</td><td>Shoe Tree, BARNALA</td></tr>
+      <tr><td>Shoe Tree, CARNIVAL COMPLEX</td><td>Shoe Tree, NEW BHUCHO BHATINDA</td></tr>
+      <tr><td>Shoe Tree, MODEL TOWN</td><td>Shoe Tree, BARNALA FAMILY STORE</td></tr>
+      <tr><td>Shoe Tree, MAMANAIA</td><td>ShoeTree PRR Mall JALANDHAR</td></tr>
+      <tr><td>Shoe Tree, SANGRUR</td><td></td></tr>
+    </table>
+
+    <h3>Uttarakhand</h3>
+    <table class="store-grid">
+      <tr><td>Shoe Tree, UNISON MALL DEHRADUN</td><td>Shoe Tree, Mall OF Dehradun</td></tr>
+      <tr><td>ShoeTree Pacific Dehradun</td><td></td></tr>
+    </table>
+
+    <h3>Chandigarh</h3>
+    <table class="store-grid">
+      <tr><td>Shoe Tree, Chandigarh Family Store</td><td>Shoe Tree, Elante Mall CHD</td></tr>
+      <tr><td>Shoe Tree, Chandigarh</td><td></td></tr>
+    </table>
+
+    <p>For detailed addresses, go to the <a href="#">Shoe Locator</a> now.</p>
+  </div>
+
+</div>
+
+
+
+    </div>
+</div>
+
+
+<script>
+const searchBtn = document.getElementById("searchBtn");
+const searchBox = document.getElementById("searchBox");
+const closeBtn = document.getElementById("closeBtn");
+
+searchBtn.addEventListener("click", () => {
+    searchBox.classList.add("active");
+});
+
+closeBtn.addEventListener("click", () => {
+    searchBox.classList.remove("active");
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+    alert("Subscribed Successfully!");
+});
+
+</script>
+
+</body>
+</html>
+
+ 

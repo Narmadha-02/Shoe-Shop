@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="newweb.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Beau+Rivage&family=Fascinate+Inline&family=Monsieur+La+Doulaise&family=Mrs+Sheppards&family=Neonderthaw&family=Rye&family=UnifrakturCook:wght@700&family=WindSong:wght@400;500&family=Yellowtail&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide|Sofia|Trirong">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+   <style>
+    body { background:#000; margin:0; font-family:Arial, sans-serif; color:#fff; }
+    .footer { width:100%; padding:40px 5%; background:#000; color:#fff; }
+    .footer-section { margin-bottom:40px; }
+    .footer h2 { font-size:18px; margin-bottom:15px; font-weight:bold; }
+    .brand-grid, .store-grid { width:100%; border:1px solid #555; border-collapse:collapse; }
+    .brand-grid td, .store-grid td { border:1px solid #555; padding:10px; text-align:left; }
+    a { color:#8ab4ff; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    label{color:black}
+  </style>
+</head>
+<body style="background-color: white">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+ 
+  <div class="we">
+    <div style="background-color: black;color:white;height:30px;" class="alert alert-dark" role="alert">
+ <h3 style="margin-top:-7px;font-size:11px;margin-left:440px"> Sign In & Get Flat Rs 250 /- Off on your First Purchase!, Use Code - WELCOME250</h3>
+</div>
+  <div class="n">
+  <nav class="navbar">
+    
+  <div class="container-fluid" style="margin-top:-40px;margin-bottom:-10px" >
+    <a href="newweb.html"><img  style="height:150px;width:150px;margin-left:-30px" src="images\shoes-logo-design-template-premium-vector-removebg-preview.png"></a>
+    <h3 style="margin-left:-810px;margin-top:60px;font-size:18px;font-family:'Audiowide', sans-serif;color:black" >FlexStep</h3>
+   <div id="a" style="margin-right:-300px;margin-top:10px;display:flex">
+  <div class="d" style="margin-top:-30px">
+  <a href="women.html" class="dropbtn"style="font-size:18px; margin-top:10px;color:black;font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif"><span class="un">Women</span></a>
+ 
+</div>
+  <div class="d">
+  <a href="men.html" class="dropbtn" style="font-size:18px;margin-top:-20px;margin-left:-10px;color:black;font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif"><span class="un">Men</span></a>
+
+</div>
+  <div class="d">
+  <a href="kids.html"class="dropbtn" style="font-size:18px;margin-top:-20px;margin-left:-10px;color:black;font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif"><span class="un">Kids </span></a>
+   
+</div>
+  <div class="d">
+  <a href="accesories.html"class="dropbtn" style="font-size:18px;margin-top:-20px;margin-left:-10px;color:black;font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif"><span class="un">Accessories</span></a>
+   
+</div>
+  <div class="dropdown" style="margin-top: -3px;">
+  <a href="gallery.html"class="dropbtn" style="font-size:18px;margin-left:-10px;color:black;font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif"><span class="un">Brand<i class="fa fa-caret-down"></i></span></a>
+     <div class="dropdown-content">
+    <a href="#"><span class="on">JOVE</span></a>
+    <a href="#"><span class="on">COBBLERZ</span></a>
+    <a href="#"><span class="on">RONNIE GREY</span></a>
+    <a href="#"><span class="on">LA BOTTE </span></a>
+    <a href="#"><span class="on">KetImporta</span></a>
+    <a href="#"><span class="on">IVITA</span></a>
+    <a href="#"><span class="on">COOD</span></a>
+    <a href="#"><span class="on">GABICCI</span></a>
+  </div>
+  </div>
+<div class="search-container" style="margin-right: 300px;margin-top:-21px">
+
+ <span class="material-icons search-icon" id="searchBtn"><img style="margin-left:20px; width:24px" src="images\search.png"></span>
+
+    <div class="search-box" id="searchBox">
+        <input type="text" placeholder="Search products...">
+        <span class="material-icons close-btn" id="closeBtn"><img style="width: 25px;" src="images\close.png"> </span>
+    </div>
+<a href="login.html"><img style="margin-left:20px; width:24px" src="images\avatar.png"></a>
+<a onclick="openCart()" ><img onclick="openCart()"style="margin-left:20px; width:24px" src="images\shopping-cart.png"></a>
+<div id="overlay" class="overlay" onclick="closeCart()"></div>
+<div id="cart" class="cart-container">
+<div class="cart-header"style="color: black;">Cart <span style="color: black;" class="close-cart" onclick="closeCart()">✖</span></div>
+<div class="cart-items" id="cart-items"style="color: black;"></div>
+<div class="cart-footer">
+<div class="total" id="total"style="color: black;">Total: ₹0</div>
+<button class="checkout-btn">Checkout</button>
+</div>
+</div>
+<script>
+let cart=[{name:"Product A",price:300,qty:1},{name:"Product B",price:450,qty:2}];
+function openCart(){document.getElementById("cart").classList.add("active");document.getElementById("overlay").classList.add("active");renderCart();}
+function closeCart(){document.getElementById("cart").classList.remove("active");document.getElementById("overlay").classList.remove("active");}
+function increaseQty(name){let item=cart.find(p=>p.name===name);item.qty++;renderCart();}
+function decreaseQty(name){let item=cart.find(p=>p.name===name);if(item.qty>1)item.qty--;else removeItem(name);renderCart();}
+function removeItem(name){cart=cart.filter(p=>p.name!==name);renderCart();}
+function renderCart(){let c=document.getElementById("cart-items");c.innerHTML="";let total=0;cart.forEach(item=>{total+=item.price*item.qty;c.innerHTML+=`<div class='cart-item'><div><div class='cart-item-title'>${item.name}</div><div>₹${item.price}</div></div><div class='qty-control'><button onclick="decreaseQty('${item.name}')">-</button><span>${item.qty}</span><button onclick="increaseQty('${item.name}')">+</button></div><span class='remove-item' onclick="removeItem('${item.name}')">✖</span></div>`;});document.getElementById("total").innerText="Total: ₹"+total;}
+</script>
+</div>
+</div>
+</nav> 
+
+<div class="b" style="display: flex;margin-top:-130px">
+    <div class="accordion accordion-flush" id="accordionFlushExample" style="margin-top:130px;">
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingOne">
+      <button  class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Availability
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="flexCheckChecked" checked>
+  <label class="form-check-label" for="flexCheckChecked">
+   In Stock
+  </label>
+</div>
+
+<div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="flexCheckChecked" checked>
+  <label class="form-check-label" for="flexCheckChecked">
+    Out of Stock
+  </label>
+</div>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+Price
+    </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+        
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingThree">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        Gender
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+   <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="flexCheckChecked" checked>
+  <label class="form-check-label" for="flexCheckChecked">
+   Girl
+  </label>
+</div>
+
+<div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="flexCheckChecked" checked>
+  <label class="form-check-label" for="flexCheckChecked">
+    Boy
+  </label>
+</div>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingfour">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapsefour" aria-expanded="false" aria-controls="flush-collapsefour">
+        Color
+      </button>
+    </h2>
+    <div id="flush-collapsefour" class="accordion-collapse collapse" aria-labelledby="flush-headingfour" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+         <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="flexCheckChecked" checked>
+  <label class="form-check-label" for="flexCheckChecked">
+   Red
+  </label>
+</div>
+
+<div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="flexCheckChecked" checked>
+  <label class="form-check-label" for="flexCheckChecked">
+    Green
+  </label>
+</div>
+ <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+   Blue
+  </label>
+</div> <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+   Purple
+  </label>
+
+      </div>
+      <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+   megenta
+  </label>
+
+      </div><div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+   White
+  </label>
+
+      </div>
+      <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+   Black
+  </label>
+
+      </div>
+    </div>
+  </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingfive">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapsefive" aria-expanded="false" aria-controls="flush-collapsefive">
+        Size
+      </button>
+    </h2>
+    <div id="flush-collapsefive" class="accordion-collapse collapse" aria-labelledby="flush-headingfive" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">         <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="flexCheckChecked" checked>
+  <label class="form-check-label" for="flexCheckChecked">
+    Small
+  </label>
+</div>
+
+<div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="flexCheckChecked" checked>
+  <label class="form-check-label" for="flexCheckChecked">
+    Medium
+  </label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+   5years
+  </label>
+
+      </div>
+      <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+  7years
+  </label>
+
+      </div><div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+   8 years
+  </label>
+
+      </div>
+      <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+   10 years
+  </label>
+
+      </div>
+     <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+   12years
+  </label>
+</div>  <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+   10
+  </label>
+</div>  <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+   11
+  </label>
+</div> <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="id="flexCheckChecked" checked" >
+  <label class="form-check-label" for="flexCheckChecked">
+   15
+  </label>
+</div>  </div>
+    </div>
+  </div>
+</div>
+ <div class="row flex-wrap" id="productRow">
+    <!-- Card 1 -->
+    <div class="col-md-3 col-10 " style="margin-top: 140px;width:260px;margin-left:60px;">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge">25% Off</span>
+          <img src="data:image/jpeg;base64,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" alt="">
+        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Women's Hand Accessories: Bracelets, Rings & More – Nolabels</div>
+          <div class="price">Rs. 2,999 <span class="old-price">Rs. 3,999</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 140px;width:260px">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge">40% Off</span>
+<img src="data:image/jpeg;base64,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" alt="">      </div>
+        <div class="product-details">
+          <div class="brand-name">Ronnie Grey</div>
+          <div class="product-title">FASACCO Gold Jewelry Set - Trendy Women's India | Ubuy</div>
+          <div class="price">Rs. 2,099 <span class="old-price">Rs. 3,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+        <!-- Card 3 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 140px;width:260px">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge sold-out">Sold out</span>
+<img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMTEhUTExMWFhUXGBsYGRgYGBcaGBoaGhgYGBkZGB4YHyggGBslHhcaITEhJSkrLi4uGh8zODMtNygtLisBCgoKDg0OGhAQGC0fHx0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKy0tLS0tLSstKy03LS03Lf/AABEIAO4A1AMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAAAAwQFBgcCAQj/xAA9EAACAQIDBAgEBQQBBAMBAAABAhEAAwQSIQUxQVEGEyJhcYGR8DKhscEHI0LR4RRScvFiFTOSsiSCwhb/xAAZAQEBAQEBAQAAAAAAAAAAAAAAAQIEAwX/xAAgEQEBAAICAwEAAwAAAAAAAAAAAQIRAzESIUEEEzJh/9oADAMBAAIRAxEAPwDcaKKKAooooCiiigKKKRxN8IsmgULU0ubVsr8TqPE6etZn0u6dOzNawxAUE5rh3GImPWO+aoWP2hdY9u9cJ7zoPL/VTa6b1ielOHUwCX/wGb6Ux/8A7jDgw0rwhhDelfP9zHMplbhHeaeYTpJdClTl14kTPnQfQFjpXhn3XADyIM+lSeCxdt9UcP5ya+aj0kxIIhgT/cVBNOsHtTGOwZL3agH4mDRuG7fTZp9LUVj3R/8AE+9bYW8WkgaFuXjWrbM2lbv2xctMGU8uHjVQ7ooooCivJrzOOdB1RRRQFFFFAUUUUBRRRQFFFFAUUUUBRXF66FEkwBvpp/1azrDjThrPlzoFsZjUtKWdgAN9ZX056arcm3aaF3Ezr3x3RUb+IvSe47lF+GdIIg6ex/usybagntKT741lU5fx6gBV0UcN/GZPnrUXiWJJMz6z9a4VgwlZHjSVyRv9f9aVdDlrh4V4jct3EfccjTzZezbuJfq7KZ2gk6qsAcSWIHLjxFTOOw+DOz0yrlxlu5luQGzEksGFydI005EHvoiHtmRI8qb3b7LEMwjhJ0NOMLh7uRrgtuba6O4UlFPDMRoN4+VMcQ3GipjB7UZSS0OCIObeRyqw9FelX9HiFa0xNhz2kbevNfDkf5rPXvmdDXdnENmAGpNTQ+vcJjEuItxDKsAwjkdaqfSnp9bw79Rh0OIxJ0yLqAf+WXly+lZLs7pvibGF6hGIzGM8BsimZKkcd8TprXOB6U2cMCLFtsx+J2Y5mPEs28mZ0ECrs0vL7L2xje1fxS4VD+hW7Ud6odPM1wfw5xS9q3tN83iwHhvNUo9Ob53AjXnPrmnn3U/wvT86dYHBHFQsegE/Ooqypt3auzSP6lf6izME/qA5hgIPdOtaJ0a6Q2cbZF2y0jcQfiU8iOBrN9n9NkuDLnV53qwyk6cA4AbwE1DHaJ2dihisLPUsYvW9Y3jWDu3+I05g1UbxRTbZ2OS/aS7bMo6hge4/enNVBRRRQFFFFAUUUUBRTPae07WHQ3LrqijiT8hzPdWQ9JPxhuM+TCWwBMB3Ek8iBwoLX+K+3TasrZtmHfXyX+Y9Kx+9tK7BIuNr/wAjv7666RbZvXyHuubjr4bgdQOG4n0qM6zdyPGN4qKWu3Rc0YkMvM6NMAiKjcVhRJIk68DqKVxBgydRx9/evM8wSdDuf7N30CMRub10/wB1M29h4r+nGK6kmyQSWlZyjQtlBnLv1jnUx0Q6GpjUutdvdUUgLlUNOYE52E6LpHfrypz0S2btBcK9y3dU4e27E2CSS5tnt5dOysn4WIDHflnNV0iL6HXepxtpoZB+uVOiHeSI7KzHa3DfMVPbe2G+Lxz/ANMUa29lFuPIA605ivwzmbS20mJBPOrJ0V6RHFYh2t2kRggWc51zHNaZGy/9tu0CDEQNJkVUdm/1OFvdY1pkRy2UMCCoLFuqIGj2wSSpUyskwoYxdInejXRzGjA3MMz2kF3MsMpZkNxO0rEEAyFidYJ41kl7dHI1sh2ljHRmVktZrjAmJZOw0SDyZt/EFDpOjLZXQjDHCG1cVWum5JvKCGC5gQEn4ezC8tSdal0sY/oO+lS8KF0iZ+1POlOzUw2Lu2UfOqEQZBMFQ2Vo4iSPKmFzcPKoHGHuEDQ6Ulib0agRPKubW6vLiTQLWMQTypUXTUahgTThngg86aXaRw2Kjw4ggFT4gipS9eZk7BJQiMhlhMbgTqDG4a+NQKODv3UrZxGRtCYOh5RWWmwfgb0ilXwTn4fzLfPLMOvkSD5mtcr5i6LbU/psZbxKmYJzLpqGBDCfOt32H0yw99urBKOdytpPgRoasrNizUV4DXtaQUUUUBSOMxS2kZ3MKokmlqyH8X+kzZhhbbaDV474gUopn4gdL7mNvGCRaWci/KTzNVLAiXB5a+mtGL099wrzCPB98agf32I196U1L8tx4cqdXRK+Gv2NM00Yg7j9aK8TEcD7FOFwuTtCCp38vA/vTG4hnz0Pvgfka7w+Le2dN3FT845UF/6AY7BKtzD3rc3LrBULCQARAQNP5Zza5u/foKmH6L423azWcWouSCwhglwDKMzjWHAGog5goBMzMFsDD7MvYO4bhC4vtZR1hVlI/wC2La6B82nOT3inXQy6bxcX8TdYq3ZXO2YbjmhjvBWJGoltddNRlatj9E1wuQ22Fu7vgsXt5XILKu4lVbKy+e4sacYrCi6l7DXiXR1IB+ESxGQqZjOGUaxxWo3pVszE3rVp0dXayDctQoD9YjFlJ/Sc2UAgZRBf+7swW3ukGJCWVNyymIuhXhEdmVVMnQZl1ygElgIzajgqFdpYT/pVrreue4TClSFGc6wTr2yqqFzb9BUrtJns4brUdheugjKD8TIhvMqz8MorAEchTPpfize2Ub+S3dYqmdwCoUM4AuIO0d4X9QiZ4RVMwmAxC4SzinzdUL6jMz6rbym0IDHRNWWd26pFPNudMsNisEyXcNOJaArQMqHjcR/iAj9PPTUa1TLq8PCrFt3oret2VxhC9UwUuJgqzEqxjdlLmQAZGYCNKh3tbj4Uqw1VdK4uaa0+ezCz3j7/AMU1x1qAe6D5ezUU3uJv9fvXoOgFDXO0R3mu1XX3yojtF3H3pSqQxjj+wpGw8a0mzRrxoro5lYkc6smzekDAJp2kiDu0HA+lVbPINd2HZSZ3R9Kliyvp3oX0nTEIBm1gevEVba+S9kdI7lhwyMw8Ca+gvw86W/1lqGPbX5jnViVcqKKKqEMfiBbtu53KpJ8hXyxtbHtexVy4TJdyf2H0FfQf4nY42tn3o3sMo8yBXzYykP4N85qVY6xgn0mkLJgind0SB6e/WmJ0miJW3cPj96VfChxI1/b39BTC0Z1Hn41IYG9BgmAd3caljUImwCMp8J+h+3lSBsE9kiHHz4DzHOpVrcyOPDw5ferLsrZmBu4MZmJxssFQMQ5eTkVVmCpWJaIGvkhSGw+gFm9h7N17rE3ASyqFhTMZdQTI+ZkQKsuK2ThsMvVBh/VquexeYA3LsAqFkx1uYdkrIjT4dDVK2zsU2mVb1i7bYgOrq6uDwkZVAJHiKdDrb8W75uXYWAXR1ZYGjA6hWHOddMwbQjUrOmk4i24QrqGA3CG1kkAZt44Tp5VCHofbxdpjduXMznTIQgUICoQgCH7QntAxIAiNWHR7aWIdjbvXiSrAB8qZnTTszoQTME6kHSZp5i9utg3azaAupIcgkllDsSyoeDDUQ09oKN7Eh7RR+mDXsKzYBb5fDgWyF7O7KpCsQJ+IZo3ag0xwe1MVfsW8CHm1nAVYA1JOUFt+UM0/6qV6d3sG4tXMKmU69YVXIrExHZ0hhxI0PfURs+1kfzGvKdx9alaiV6e7MxeGRLFy8TZcm4qKTlDT2pBHBmkcO1z3Q2Dth7feD99PrUltfEXLrzednbLCliSY3x8576jcHfyvlPwsI9NPp9Kmwrdt/kNzifQx78K4u4QPYUxrkPqkGPRaWDAZlO5pH/kI+RrnZ+JHVhT+m4QfAyPfjRVcGHliOO/1p4MOQfA/QNNdYdfzYP6T/wCp1+lPsKJBPA5vfzqpowTDE2yY4/wPrRdwRBIPCJ+dTNlQABw/YkfUU3a9LGeJ/eptUL/TgAnnH717bAK6+FO9ojUR3/OAPpUU9wiqgIE1cPw9282GxCkHskwfDvqoNazE86e7NGW4m+dKI+u8NdDqGG4gGioroheLYSyT/bHppRVFR/GO+eptoN2dSfMwJ+dYxtLDRduRukkfWtu/FnClrOYDVSreh/msg2igNyRuYAjukfuKxWojAJWPTypjiLXzqQGmnvvigICSp48fe402aRmGuR731KYYqdJHvgRx+optiMEVM8Pvxr1bX8GqHWcoYYacOMeEb/cinWHxlxLiXLJIuA9kqJMmRoIMk8teNM+sYaHtD386ebI2o2HvJftxnQmAw0Mgg8d8GrEXfY/SdGW3axK3Di88QbeViCzFSJACqAeMRr5uunGAa4bZtYFszfqViM8jcyoe0DvmQRrMTrC4LFY3ad7rbdvDhsMqxmVhEzlGYdozkbiB61L9FtqbSvX1a5Y7CyrAMiIo+FmCnMxYePMca0yrtvZl+5Z6k2codjbPZYLbALKg7R1IuBDvO6rVt7YS2sFh7AWXthULohJ7UhySBuDsHE8VFPtt3hGVWSWuW10YErNwEnTd/NMtqdK7lnFdTfC9UQDnAYOqEaPoYZMwgtEqZERBrKoXp/grCYO0vVm3iIRmECYHZcsykq5zEbvlxpWJuwLbf8IPfGmvpV6/ElQVtXzeBLSgtQIykSXUqIIJy7+YrNDcJRRPwyPKpksTN69nSf1DUe+PH1qMxxntDgZ/fyrzDYoxlPDT/dIYlyNail7mL4+/c01t4kjN3maau0bq4z1dJs8e9D5+YPrFSWExACgc8o9TP2qCe5pXSXt3j9BVNp29jIB/x+e/7D1prbuzPj89wpgbv7/T7AUphj+o8Kmg7Z5dh4AegH1mma2+0V5n7xSysBcPdBP1rgntk8t1Ue3E/M050/sYWbigcxHnSODXtSfP71of4Z9GTicT1zD8pI14FhwFS9r8bD0awxt4a0h3hRRUmBRWmUL0owYe0wIkEQawbb+ANq8VG6dO8d3vWvo3GLKkc9KxH8SMKUxMcI+uuh9azk1ioeI5+x41w+q5o1G+nr2w3f8AXz50wFtrbQfhOn81FKJjjEHXx3+E8a8kHcfrXV3DSJ01+fvnTXLB0meI+9WIWLcx77q80ia86zgRp868IHCqLFgsJtDDL1ttLtkXABmIC5gNRIOsiZBiddN9W1wdn4MC1isz3WKqpazbYA/E9s3DBEkHUMZPCoDbeN2ricKvXp+QWU5iETMQpIZpIgRLTAHGvOiPR/rrkrkdhudw3V5pgC2CAbhEgljA4Lqc61l3sclGBOYSQwW4Mr5pGmuhE8SBv4b656XYjFYh7aNh2S7Ytu9uAzZ7YPbzAjQQRoe8fqo2bsVjtI4brHuCzca5evZYLPvneQoDQniWPGK05gty21tuKlWMlWKmMwLCCJiCQQfrU3oYthOj97FYe7i7GQW7QJdCxzAqMzqgAJbTtCY0YCSQTUJhbcg+/GtT2x0a/wDh4h9l32Z7rMLiW3QpdRWKug4ZgJ1UgnUcaynZl2Y9aWLKWa167j57vGm+Lbd3jf3jf776f4gayd0fPTWo5joV758/5+woU2akWpwu6DSNxIOv8UQnmr2a5ZK8AqhdWp5bGkeZpnaX2KXLe/tUCqHU99O7doETxppYTd406Z4Gm/7n2PWpViT6OYLrsQlrgx19da+mNh7OSxZW2igADhXzh0DJGLtECdfuB96+msONBVhStFFFVHF0ceVYx+JjTihxJUaeJb7R61s9w1jG2EN7H3GaIUGJ5IoHvwrOTWKgXSQZHPzFeqQ+hiedTvSXYLWmQgaOo85AqrXVYHdPyINQLZTbP/H6fxXV5QdYkd28fv5V3axJPxf7pO4vEelAzuJGm/6+YrinJU0m6RvMCrsWNemWJuGxbvAXbVt0JthYa6U0UMdcxBgiBBIGlWPG9KHuY6zls3rCqCrhkPWEE5gGWDCg8d8E91UbYmONi9bvooLW2DANMHhHPcantv8ASG9tG+oW2yAqFCKWfjJdtAOO8jcKbTSzYzaVi1iFfBraWeziWJMOXMhQF16zMM2Zomd5Ew82ffuYnB3C9trNxkdlUyDuPV5gfiDRx0Md1R2MwGAsdXeLstyzBFkMGkaCWQiQ2ZhMxrA7qjNtbWbE4u3dSxdtpbtpbN1oRtGYlhbMmCXidN51G+tsq3s3pRet23a1ca2lyM7KA1y07dnMQw/MU6APIfcCTCzBLs2/aUXzac2JC9aoY2zO6Gjju1jXTfpVz6UdErq3rN3CWwev7L21U5A5ALg8OqYSTIAEHui24vo7irmE/wCmi/h1w+VBnZGNwBXDi2NQpUEL2/iI3ie0Z/i7ZaCGWd4PvXkajcTZ103j3PjXjlrF25bJEo7I0GVJRipjmNNNKWe+jakGeYrPTXZnXp+XvfSzWxwOnfXK255VdpozuW6Sy1JXAqiKZHjQ04VDTuyp76Qstw1pw1zSBRDi0/rS9xZWAOO/vNNLC7vWrX0S6OXMZcyhTkHxMOHcDuqVqJz8Kdgtcv8AWlSEt8eBPAffyre7Y0FQ/R3Yq4e0qKoVQBoPueNTVWJRRRRVQliR2ayXGYYi8bnOAT/mWkehFa3iB2W8D9KohwHW2yBvnz7IH20rNahl+IuHAWyw3AgfT6xVM6Y7DCM7qu5h6Mitw7yatvS+/nwyzOZbiePEfzTzpDsvPbLbw9q3PkGH00rGV17axm/TEy2saA+H3oluI9+VTybH6xHgdtGIPePf2qFxWCe0dd07/wB6ssqWWECPZrgIeHvzo68868a7zPyrWk29APP7/M1NdDtoXLWLtiyEzXfyTnkjK5WTO+REz3VX7jmjD4hrbLcUkOpDKw3ggyCKuk21ra+Kt2reN/rXtjFspCLb0YLlHU9SYzEEjtSeGsAVDfhjsZL5L3T2c7KRJGb8uNSNYAZo7zNULae1buIdrt18znexEaAQBA4DkK1bZZw2zURDcZ7TB7jMQrKSBbBJKcHDKFWNY41YyZfh5tHF4i5ca5fL4ez2UkLJJaV1HxHKBJaTu5mrldOa4MrqDlMh/gjhMGRBB14SdDNVvo70ka7ifyrCi1eDErOVrYUN1TnQjt5XJA07a6mDLC6+1LROJxHUpZOW26KSR2nCZQBvYs4nWB3RT6KVt2+mKvXbt5Ql1mlxJtMDpuLFrdzSPiFsmKlbvRLCvhsM9m6Q5cLfbNmATKS9w71tkEQBmIOYampPYljCXLyG4trKogW3Rn4lVKiZyiGBUyAwBEQRUv0x2dh8DgWvYW2qMbqkSCcxcgHedIUkjlEd1FeYjC7Mwy27n/T+uXI2W4FU2iezlDtcIUkwe2Z4njVR6Q9ETYwaY5biZLrj8pZ7AuAsoS5JF0KBEgDdNSWwPxVvJIxFkXlygLkOQyJEPMhhBjh5zVCvXmPxMFUElUkkJJmFB0FSrCbLzpB1FLM68ppvdYmpFriCTTm0PGkLLjjVp6LdH3xdwIm6JJ7h/uqiMw1osQAJJ7q+ifw02F/T4Rcw7Tamo7ot+HNizDOM7DjwnwrQLaQABwpB1RRRVQUUUUHN0SD4VX9lW4u3F4bx6wf/AFqxVDNbyYgHg0j1H7qKlVUvxFweRM44usgc59/OrBsQC9h0Uj4rI+TGD8qZdPFDrZTTVwT4Agff5U/6HocncBlHhmY1Pq/GeX8EcPjCCOzc0HiNV9RI8qd4/YStKkAg7v28anfxE2SWsm8o7Vps2m+AZ+9c7LxC3bNu5zA/Y/UVy8suN3HVw2ZTVZhtrodctksoJXmNfXlVfxOy7yCShy8xqPUVvdwBRJ3D6f6PyqE29s+y2iouY8qk/RVv5pemKHDXD8KMfBSftFJ3sBcG8R8/XlWu4Xo+F0In1iojpTswBQQI3D9j9vOvSc+7p538+ptQdhKlvEWXxFs3LIbtroZBBG7jBIMcYq5dIruy72CdcJlS6LqdXbAZCzsVViLZiRlJGbujlVXv28s8uNT21eiN3BWFxVx01jIEObKzqcrMSP0jURPay8K6JXNYa9HNtf01/E3LaZ1W2IAOUZbTKimYMQsme7dQ/SG/jcQt6+35aXlNu2o7IuM3Z3RmyqCxJ4LGmanPQHpfawIuWrtnPbuMpLCCVAGUgqYzLBmJ4HnXnTDH2b5tvhMPct2Lds2klCq3bt38teqXdouY6cRrrVRJ9BMKl3GYhmBHV3rptaCB1xk7+QVTp/cTxqz9JdqHDvZsZlZr1zI1lgrdkKxzAcO2FGsgz6McTiDgsHhrRQpiH6gEwDJ0F0ExDNCvPhwkUkmKwRt4LFXIF3Opt8WY4hCSHCySVuazw1pr6bL7UwGAv2es6sF1dA4C5SgZ0RywtgFcqydRAynvpl026KYSzhBbt2RbIuKFvRmKszgfmuTmKtOWdYkGNKmtn242lihcBVX6t7axJZCsOwjeBczAjeC5neKibXSu0Ll6ziyerUgsGDEgExqQMw7WmnwkD+7S2EZKE3g6fY0l1XvhUnds2jdfqw3V5myBiCwSTlB11MRUlhdikt2BMKCVuAjnuAM8B61jbekFgtnlzMafWts/CXZORmfLHZy+piPlVZ2FsxCRAzXDoOyAqRvaBy+Zith6LbJFi0AB+57zTs6TaiK9oorTIooooCiiigKjdtWZUMN4O/5ipKme0ZIyL8R+XM+X7Uoo+075xOIVBplMHujfHMy/yq67HshVMCBMAdyiKpOxhGJYjci6/wCTE6+sCtAwtvKoFZjVJY7DB1KkaMIPnpWcdFgbb3cK36WJWe4mR9/OtQIqhY/BZMaXH93yIkz36fWscuHlGuPPxuzu8sgjuIphh8JqSxl57R8NNOAFWHEbOJ1XUcuIqOu4VgYIK+Xua4csMse47seTHLqu+qGXw9iqztvCZg2mn7TVuRdBmH7GonbNkZZ99/ymsS+2u2RY7DHUHgaisZjrrIttrjlE+FCxyiNBAq847BgmCO484PH3zqo7SwMMQN43d9d3Hntx8mGlfuKPD1q27S6d3LuEsYYWUtmybRFxTP8A2iCpRYAUyJ3niONVm4d+mtNjNe8rwrSunu2LN6/g+pxC3hFx2ClYU5dC2UCCYOh131V7vRnE28Dh9odkBCGUqZdUZ1NpzIj/ALhOmvxDkaQ6E7FbFYtbasEhWdmadFEKY5mXHz5UjtXFYqyHwFy8/V2nKm1PYlG0I4xPaAmBymqyvXRi3jNogY0X0t3MO1y2qqIDBkDw4J4uVOszrpoKod3EXLuJtTLvcW2rxvfrUUvMcSLh8DrwpDZm1sRZzLh7rIbsIQI7U6AajQ9reIOtF3FtbxRu2jBt3BkIAiEIVO4iFFF08x+zb2GvG1dUqynQxowmAw5gx7IrZ+iWz1xNm25gOoy5oDAjkQe8b6yvau18Rj7q3bwQFVCgW1yqBJOgJJJliTrx4Vr/AOHdk28PbB4nw41i9tfE1Y6Kra/MQk3Brmb9X/HkF7hVqwtzMitESAYpDruA1PIffkKc2UyqByrUSu6KKKqCiiigKKKKApJB2ifAfela4Oh8aCg4G1kxt1CNHfMveMxJFXrD3gVB19KrnSzAFSuJtglrZzwOMaMPMceY76kdgbRS7azI0idx0ImDB7xNSLUuGHOqrft9Zfu/5R5hY+tWYXBVb6MqXz3Dve5cbyzmPHQUpFitrz9mlGtAiDrSkUVdIhcZaiR6VB7XjJ4RPfVm2guvlUDjsPIj1r5nLj452PocOW8VK2nhyO3w+3P71BbZwRftKADGo751jzq9Yux2dd40P0+k1WMPazgA7tZHeJ+4NXHJrLGVnOPwzKTI0NR7L3VoG1MEr8Nf2/3VbvbL10rrw5NxyZceqicHeu23Fy0zI67mUkEcPoa5uBmZmcksxLEkySSZJJPEkmphdnuIhJ98qWt4FyYVTPeI+u6tXkT+Mv0K6RLgmuZrK3Rcya6ZhlJ01B7JnXwpHZuwWuuciZZJMcFUzAHGeA8Ke4bYhUyZJ7hA7/GrvsDBoi5lPpofONf9VP5JUuFiK6P7PFrsFQTuAid3H331pGw8EAiqSSZBMDTv14CoNVt27q3QsqT2xEa/zv8A91esBetuoKEERu4itY+2bs4toBuruiivRgUUUUBRRRQFFFFAUUUUHhE1U9o7CuWma9hDkM6rEqY5rxHhqKttFBV8H0mUqUvDq7uQtlmVaBqUPEd2+nHRBfyLX+C+pAJ+c0r0j2JbvWn7IzQT5xvB4N3jzpn+HmJ6zBpzWUPiun0ip9VZ6KKKqGO0N48Kj7tmQecH1qQ2hvFN4r5v6P7118V1jEFtCxKlhvifLjVNVcjNy6w+hM/vWiXl0nlNUXF2e26c9RPPePfjXnjXTPaL2lbytIGgIPkRB9ND5VH4jBw3vX39jUwxzKeY0I/f5ivbdjPbGnaGh56QfmINblPElgNnhwJ4fzrUgmzwN3vf5Uh0dac9sntJqO9T7j0qcZJAjfypVkiKvYXSRrFIYIdXd7mB07xvH3qZFuR3ez96jsRY7Uj9Os8j/r61rGs54pXrFK9x0j3xrrYG0crm0eGq9441H4a/PdzHEfx30htNchW+DBtsCx4FDo4PgJPlW5k87g0fD4gxKtPcdf5p5bxE7/Ubqp9jEsp0NTWDxO48DofGurj5PL1XJycdx9pwNNe03XupdTNejze0UUUBRRRQFFFFAUUUUHLmAZ3VT+gbhLmJtDcbrXE71PLwII9Kmts4on8pN5+I8h+5pDF7HYWkeyQt+1LKT8LT8SN3Nz5waip+meL2gqabzVeXpWLgKQbd1dHRt4P3HI8a5w8kya8OTm16j24+HfupVcQWJLaQflFc3MSo414bwps92a4sruunHAf1K6zz5VWdo21NzuJK/wD6X7j0qyK1Rm0rUnxPzG4+NZj1kVK8pW4ROpGUz37j5/Wu8Fd7cbs4jwdf3BPpTna9rMJiHXf3jmPrUa4EC4ANDmI/x0ceknzr0gVxTdXeS+ODZLg/4vx8Jg+YqzKwDHQ8ToCfe+q7tTDAJmABBH8qfWPWpTYeKLRJkgR3kaQTQPVDEsIyid537gdBwrwWQBFOyfiJ96Coy9tS1DEOpIBMAjgJqyWmVk7eX8KDrx4HjTbak9RcBEyjD1EainWFxOdA247mHI8RSOO1VV5kfzS+ie5s42bc/LXjEr/4kj7VYtnuCsVXMNahZHEkxzkk/ffUpsy7W+PLVeXLh6WbC3J9P4NOrDaxTHBnU+tPV519Ce4+f9OaKKKgKKKKAooooCmG1sb1awurtoo+57hT4mqpbxOa67tqTu7lGoUfXvJ7qlulk2lMFZCLmYy2/vJ5+91JY/aBOgqKvbQLHs6D50krVyZ8tvqOrDi12Q2hslL+rSrDc66MPPiO46U2S/isNoyf1Fv+5NLo8VPxeR8qlVaaUrnuTpmJHA7UtXgSjSRvU6MP8lOo86dMKj8fsu3dIYgq4+F1OVx4MPpupkuPuWHt2rzdYLhyo4ADTv8AzBu/+w9Ky0mZpvit6+P2NKk0liBuPI/xRTTF4cOI3HgarFyybblW+Fjp4xHzGnpVuupUNtiyG38Y/wBjvrUKa2+1ZAO7VT4/Cajtn7SWwtvPMzkMD+0w329KfbLJOdD4z3g5G9d9QOMxDLcKCBmuxmiSMwExPeJreE3dPLkysx3E1tzaZdhbtNIOpjjMAD3zqIxuBe2uYjKA2Xx0me8U3sjK1yCdBIPHRh86f4nFdbdtW5YqSg7UcN504muuTxmo4rfK++07sS3FkyNSzd3GJ+Ve3Wl/8R82MfvT67uqNw5+I/8AOPoB+/nXFld3b6GOPjJEqtwAASBTzADU+R9+lRZUKp37iZ8qlNkjSa1h2zydJzDfHHdUoRUZgB2mPgPl/NSkbq+jj0+ZeziiiigKKKKD/9k=" alt="">        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Weldecor Crystal Bridal Beautiful Hair Accessories For Women & Girls Hair Pin  (Silver)</div>
+          <div class="price">Rs. 2,699 <span class="old-price">Rs. 4,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+      <!-- Card 3 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 140px;width:260px">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge sold-out">Sold out</span>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh77zBF4YDKXz0Q4WreGvJ8lZ6cdmocDMitQ&s" alt="">        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Women Accessories And Jewellery</div>
+          <div class="price">Rs. 2,699 <span class="old-price">Rs. 4,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 1 -->
+    <div class="col-md-3 col-10 " style="margin-top: 30px;width:260px;margin-left:60px;">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge">25% Off</span>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfo9wyROV8IsRRgDN7uPcI2hCf5pUbqPWOwQ&s" alt="">        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Buy Women Accessories</div>
+          <div class="price">Rs. 2,999 <span class="old-price">Rs. 3,999</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+     <!-- Card 2 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 30px;width:260px">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge">40% Off</span>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST9_oHD0_A_clwdcrZr-MwZtPer7xlDlOfhA&s" alt="">     </div>
+        <div class="product-details">
+          <div class="brand-name">Ronnie Grey</div>
+          <div class="product-title">Accessories - Buy Fashion Accessories for Women & Men</div>
+          <div class="price">Rs. 2,099 <span class="old-price">Rs. 3,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+        <!-- Card 3 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 30px;width:260px">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge sold-out">Sold out</span>
+<img src="https://www.cdnensemble.xyz/pub/media/resized/product/644_964_734911-1_1.jpg" alt="">        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Buy Latest Designer Accessories Online for Women </div>
+          <div class="price">Rs. 2,699 <span class="old-price">Rs. 4,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+      <!-- Card 3 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 30px;width:260px">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge sold-out">Sold out</span>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKrjRegCSHAhOm6EBNkY0Y5D1IIpcb7VSORw&s" alt="">        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Jewellery Accessories for Women</div>
+          <div class="price">Rs. 2,699 <span class="old-price">Rs. 4,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+     <!-- Card 1 -->
+    <div class="col-md-3 col-10 " style="margin-top: 30px;width:260px;margin-left:60px;">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge">25% Off</span>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZfXnUcFA7mzZANwarWFvmApdANeUuzUKzSw&s" alt="">    </div>    <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Women's Gold Half Frame Aviator Sunglasses</div>
+          <div class="price">Rs. 2,999 <span class="old-price">Rs. 3,999</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+     <!-- Card 2 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 30px;width:260px">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge">40% Off</span>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvi2WAyuKomAkUMQHEWy4qJxig2qVhuWDNvA&s" alt="">      </div>
+        <div class="product-details">
+          <div class="brand-name">Ronnie Grey</div>
+          <div class="product-title">Women Victoria Green Dial Analog Watch & Bracelet - CLPLG053 (M)</div>
+          <div class="price">Rs. 2,099 <span class="old-price">Rs. 3,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+        <!-- Card 3 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 30px;width:260px">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge sold-out">Sold out</span>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBWDotP2H5NbWiEO5BymDZQrf9ghcmJhrFJA&s" alt="">        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title"> Women's Accessories, Ladies Accessories </div>
+          <div class="price">Rs. 2,699 <span class="old-price">Rs. 4,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+      <!-- Card 3 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 30px;width:260px">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge sold-out">Sold out</span>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRixbfCp6B-pQLUN1JerNNuB4IRzNq1n8SHug&s" alt="">        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Blossom Studs Autumn</div>
+          <div class="price">Rs. 2,699 <span class="old-price">Rs. 4,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+     <!-- Card 1 -->
+    <div class="col-md-3 col-10 " style="margin-top: 30px;width:260px;margin-left:60px;">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge">25% Off</span>
+<img src="https://static-assets-prod.fnp.com/images/pr/m/v300/personalised-initial-floral-art-clutch-bag.jpg" alt=""></div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Personalised Initial Floral Art Clutch Bag</div>
+          <div class="price">Rs. 2,999 <span class="old-price">Rs. 3,999</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+     <!-- Card 2 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 30px;width:260px">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge">40% Off</span>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ekedYhl2nypgjlYxiuVahEsbDqLbWEuqRg&s" alt="">     </div>
+        <div class="product-details">
+          <div class="brand-name">Ronnie Grey</div>
+          <div class="product-title">Blue Orani Embellished Clutch Bag</div>
+          <div class="price">Rs. 2,099 <span class="old-price">Rs. 3,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+        <!-- Card 3 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 30px;width:260px">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge sold-out">Sold out</span>
+<img src="https://media.landmarkshops.in/max-new/1000015617681-Multi-MULTI-1000015617681_01-2100.jpg" alt="">        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title">Women Printed Shoulder Bag with Purse</div>
+          <div class="price">Rs. 2,699 <span class="old-price">Rs. 4,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+      <!-- Card 3 -->
+    <div class="col-md-3 col-10 me-3"  style="margin-top: 30px;width:260px">
+      <div class="card product-card" style="height:400px">
+        <div class="product-img">
+          <span class="discount-badge sold-out">Sold out</span>
+<img src="https://www.only.in/cdn/shop/files/902013201_g3_f01683ed-1f99-4955-a963-89c6a0238268.jpg?v=1755595030&width=1080" alt="">        </div>
+        <div class="product-details">
+          <div class="brand-name">Jove</div>
+          <div class="product-title"> Fashion Accessories for Women Online</div>
+          <div class="price">Rs. 2,699 <span class="old-price">Rs. 4,499</span></div>
+          <button class="choose-btn">Choose options</button>
+        </div>
+      </div>
+    </div>
+ </div></div>
+<button type="button" style="padding:10px;margin-top:50px;margin-left:680px;margin-bottom:100px" class="btn btn-dark">View All--></button>
+<footer class="footer">
+  <div class="footer-top">
+
+    <div class="footer-column">
+      <h3>INFORMATION</h3>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Terms & condition</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#">Sell With Us</a></li>
+        <li><a href="#">Offer T&C</a></li>
+        <li><a href="#">Store Locator</a></li>
+        <li><a href="#">Blogs</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>CUSTOMER SERVICE</h3>
+      <ul>
+        <li><a href="#">Return & Exchange</a></li>
+        <li><a href="#">Shipping Policy</a></li>
+        <li><a href="#">FAQ's</a></li>
+        <li><a href="#">Create Return & Exchange</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>SIGN UP AND SAVE</h3>
+      <div class="email-area">
+        <input type="email" placeholder="Email">
+        <button id="sendBtn">➜</button>
+      </div>
+
+      <div class="social-icons">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h3>REACH AT US</h3>
+      <p><b>Shubh Footwear Products Pvt. Ltd.</b></p>
+      <p>Shop No A-41 & 42, Second Floor, Palam Extension, Near Dwarka Sector-7,  
+        New Delhi -110075</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025, ShoeTree · <a href="#">Refund policy</a> · 
+      <a href="#">Privacy policy</a> · 
+      <a href="#">Terms of service</a> · 
+      <a href="#">Shipping policy</a>
+    </p>
+  </div>
+
+  <div class="footer-description">
+    <h2>Shoe Tree - Your Tree Of Fashion</h2>
+    <p>
+      Looking for trendy and stylish <a href="#">shoes for men</a> and 
+      <a href="#">women online</a>? Want to look the part in style?
+      You have arrived at the right place and the right tree - SHOE TREE.
+    </p>
+
+    <h2>Best Online Shopping Fashion Footwear and Lifestyle</h2>
+    <p>
+      Looking for the best <a href="#">mojari, peep toes</a>, 
+      <a href="#">oxford shoes</a> or <a href="#">ladies wallet</a> 
+      to make a statement? SHOE TREE has you covered.
+    </p>
+
+    <p>Life can’t be more bliss!!!</p>
+  </div>
+
+</footer>
+<div class="footer">
+
+  <div class="footer-section">
+    <h2>Our Brands</h2>
+    <p>We have a host of brands that are eager to sell their products on our platform. <u>The list include-</u></p>
+    <table class="brand-grid">
+      <tr><td>JOVE</td><td>COBBLERZ</td></tr>
+      <tr><td>RONNIE GREY</td><td>La Botte</td></tr>
+      <tr><td>SCENTRA</td><td></td></tr>
+      <tr><td>TONI ROSSI</td><td></td></tr>
+      <tr><td>ID</td><td>GABICCI</td></tr>
+      <tr><td>Ketimporta</td><td>COOD</td></tr>
+      <tr><td>UVITA</td><td></td></tr>
+    </table>
+  </div>
+
+  <div class="footer-section">
+    <h2>Payment options</h2>
+    <p>All Major payment methods (Visa, RuPay, MasterCard, American Express) are accepted. Payment ways include Cards, UPI, Netbanking and PayPal. Cash on Delivery option is also available subject to covid guidelines. You can also pay using Phonepe wallet, PayZapp, JioMoney, Mobikwik etc. You also get the option to pay later by using Lazypay wherein you get upto Rs. 500 cashback on Lazypay.</p>
+  </div>
+
+  <div class="footer-section">
+    <h2>Contest Alerts</h2>
+    <p>Love participating in contests? Shoe Tree keeps holding contests for its customers which include cool offers every single time. Head to the social media channels of Shoe Tree (Instagram, Facebook) to know more and participate before cool products slip away from your hands. Moreover the welcome offer (code - Welcome250) for new customers is always open and you can easily find discounts going on 24/7 all round the year.</p>
+  </div>
+
+  <div class="footer-section">
+    <h2>Create Return and Exchange</h2>
+    <p>Shoe Tree offers you an option to create a return and exchange for your product if you want to. Just input your order number and phone/zip code/email and follow the procedures as explained. For more information click <a href="#">here</a>.</p>
+  </div>
+
+  <div class="footer-section">
+    <h2>The Shoe Tree Story - Sowing The Seeds Of Fashion</h2>
+    <p>Est. in 2005, Shoe Tree is spread all over India via 15+ cities and visible in 25+ stores. With the convenience of a true omni-channel, it aims to provide a seamless hassle-free shopping experience to their customers. That is the benchmark that Shoe Tree has set its standards on. Among its many e-commerce giants Shoe Tree being one of the oldest aims to now expand its customer base through the launch of its online portal and become one of the best online shopping sites in India.</p>
+  </div>
+
+  <div class="footer-section">
+    <h2>Shoe Tree Store Locator</h2>
+    <p>Shoe Tree has many stores all over India which are mentioned below:-</p>
+
+    <h3>Delhi</h3>
+    <table class="store-grid">
+      <tr><td>Shoe Tree, Dwarka</td><td>Shoe Tree, Kamla Nagar</td></tr>
+    </table>
+
+    <h3>Punjab</h3>
+    <table class="store-grid">
+      <tr><td>Shoe Tree, ALPHA1 MALL AMTSR</td><td>Shoe Tree, BARNALA</td></tr>
+      <tr><td>Shoe Tree, CARNIVAL COMPLEX</td><td>Shoe Tree, NEW BHUCHO BHATINDA</td></tr>
+      <tr><td>Shoe Tree, MODEL TOWN</td><td>Shoe Tree, BARNALA FAMILY STORE</td></tr>
+      <tr><td>Shoe Tree, MAMANAIA</td><td>ShoeTree PRR Mall JALANDHAR</td></tr>
+      <tr><td>Shoe Tree, SANGRUR</td><td></td></tr>
+    </table>
+
+    <h3>Uttarakhand</h3>
+    <table class="store-grid">
+      <tr><td>Shoe Tree, UNISON MALL DEHRADUN</td><td>Shoe Tree, Mall OF Dehradun</td></tr>
+      <tr><td>ShoeTree Pacific Dehradun</td><td></td></tr>
+    </table>
+
+    <h3>Chandigarh</h3>
+    <table class="store-grid">
+      <tr><td>Shoe Tree, Chandigarh Family Store</td><td>Shoe Tree, Elante Mall CHD</td></tr>
+      <tr><td>Shoe Tree, Chandigarh</td><td></td></tr>
+    </table>
+
+    <p>For detailed addresses, go to the <a href="#">Shoe Locator</a> now.</p>
+  </div>
+</div>
+    </div>
+</div>
+<script>
+const searchBtn = document.getElementById("searchBtn");
+const searchBox = document.getElementById("searchBox");
+const closeBtn = document.getElementById("closeBtn");
+
+searchBtn.addEventListener("click", () => {
+    searchBox.classList.add("active");
+});
+
+closeBtn.addEventListener("click", () => {
+    searchBox.classList.remove("active");
+});
+document.getElementById("sendBtn").addEventListener("click", () => {
+    alert("Subscribed Successfully!");
+});
+
+</script>
+</body>
+</html>
